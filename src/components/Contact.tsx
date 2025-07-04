@@ -6,17 +6,17 @@ const Contact = () => {
   const contactMethods = [
     {
       label: "Email",
-      value: "hello@gajananjadhav.tech",
-      action: "mailto:hello@gajananjadhav.tech"
+      value: "gajanan.jadhav.ai@gmail.com",
+      action: "mailto:gajanan.jadhav.ai@gmail.com"
     },
     {
       label: "LinkedIn",
-      value: "linkedin.com/in/gajananjadhav",
+      value: "Connect with me",
       action: "https://linkedin.com/in/gajananjadhav"
     },
     {
       label: "GitHub",
-      value: "github.com/gajananjadhav",
+      value: "View my projects",
       action: "https://github.com/gajananjadhav"
     }
   ];
@@ -29,8 +29,8 @@ const Contact = () => {
             Let's Work Together
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            I'm always open to discussing new opportunities and interesting projects.
-            Feel free to reach out!
+            I'm always eager to learn, collaborate, and connect with fellow students, professionals, 
+            and anyone interested in AI/ML and technology. Let's connect!
           </p>
         </div>
         
@@ -39,13 +39,13 @@ const Contact = () => {
             <CardContent className="space-y-8">
               <div>
                 <Badge variant="secondary" className="mb-4">
-                  Available for hire
+                  Open to Learning Opportunities
                 </Badge>
                 <h3 className="text-2xl font-semibold mb-4">
-                  Ready to start your next project?
+                  Let's Connect & Learn Together
                 </h3>
                 <p className="text-muted-foreground mb-8">
-                  Let's discuss how we can bring your ideas to life with modern web technologies.
+                  Whether it's discussing AI concepts, collaborating on projects, or sharing learning experiences - I'd love to hear from you!
                 </p>
               </div>
               
@@ -68,7 +68,7 @@ const Contact = () => {
               </div>
               
               <Button size="lg" className="animate-pulse-glow">
-                Get In Touch
+                Download Resume (PDF)
               </Button>
             </CardContent>
           </Card>

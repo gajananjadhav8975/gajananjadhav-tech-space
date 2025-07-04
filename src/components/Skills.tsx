@@ -4,20 +4,20 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 const Skills = () => {
   const skillCategories = [
     {
-      title: "Frontend",
-      skills: ["React", "TypeScript", "Next.js", "Vue.js", "Tailwind CSS", "SASS", "Redux"]
+      title: "Programming Languages",
+      skills: ["Python", "C (Basic)", "HTML", "CSS", "JavaScript (Learning)"]
     },
     {
-      title: "Backend",
-      skills: ["Node.js", "Python", "Express.js", "FastAPI", "MongoDB", "PostgreSQL", "Redis"]
+      title: "Tools & Platforms",
+      skills: ["GitHub", "Google Colab", "VS Code", "MS Word", "Excel"]
     },
     {
-      title: "DevOps & Cloud",
-      skills: ["AWS", "Docker", "Kubernetes", "GitHub Actions", "Vercel", "Heroku"]
+      title: "Academic Subjects",
+      skills: ["Basic AI", "Python Programming", "Web Development", "Data Analysis"]
     },
     {
-      title: "Tools & Others",
-      skills: ["Git", "VS Code", "Figma", "Postman", "Jest", "Cypress", "Prisma"]
+      title: "Soft Skills",
+      skills: ["Teamwork", "Communication", "Problem Solving", "Research", "Time Management"]
     }
   ];
 
