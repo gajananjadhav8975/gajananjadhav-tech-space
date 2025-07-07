@@ -3,3 +3,8 @@ import App from './App.tsx'
 import './index.css'
 
 createRoot(document.getElementById("root")!).render(<App />);
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('/service-worker.js')
+    .then(reg => console.log('✅ Service Worker registered via PWABuilder:', reg))
+    .catch(err => console.error('❌ Service Worker registration failed:', err));
+}
